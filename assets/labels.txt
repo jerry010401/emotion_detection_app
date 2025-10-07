@@ -1,0 +1,3 @@
+0 HAPPY
+1 ANGRY
+2 SAD
